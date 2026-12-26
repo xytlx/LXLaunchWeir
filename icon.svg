@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>LXLaunchWeir</title>
+  <path fill="#073856" d="M34 4 H94 Q124 4 124 34 V94 Q124 124 94 124 H34 Q4 124 4 94 V34 Q4 4 34 4 Z"/>
+  <path fill="#127EA3" d="M17 79 L64 56 111 79 V88 L64 112 17 88 Z"/>
+  <path fill="#25D4BA" d="M17 61 L64 38 111 61 V70 L64 94 17 70 Z"/>
+  <path fill="#AEF6EC" d="M17 49 L64 25 111 49 64 73 Z"/>
+  <path fill="#073856" d="M42 53 L63 42 54 38 82 34 85 48 76 45 55 59 Z"/>
+</svg>
