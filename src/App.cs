@@ -20,9 +20,9 @@ using Microsoft.Win32;
 [assembly:AssemblyCompany("xytlx")]
 [assembly:AssemblyProduct("LXLaunchWeir")]
 [assembly:AssemblyCopyright("Copyright (c) 2026 xytlx")]
-[assembly:AssemblyVersion("0.1.0.0")]
-[assembly:AssemblyFileVersion("0.1.0.0")]
-[assembly:AssemblyInformationalVersion("0.1.0")]
+[assembly:AssemblyVersion("0.1.1.0")]
+[assembly:AssemblyFileVersion("0.1.1.0")]
+[assembly:AssemblyInformationalVersion("0.1.1")]
 [assembly:System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
 
 namespace Weir
@@ -47,7 +47,7 @@ namespace Weir
         bool warn, paths, prefFailed;
         public bool Busy {get;private set;}
         bool Managed {get { return page=="history" || page=="undo" || (page=="help" && previous=="history"); } }
-        const string Ink="#112D42", Secondary="#465F72", Teal="#00685F", Rust="#993B15";
+        const string Ink="#112D42", Secondary="#465F72", Teal="#00685F", Rust="#1A51C0";
 
         [STAThread]
         static void Main()

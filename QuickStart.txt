@@ -1,4 +1,4 @@
-LXLaunchWeir 0.1.0
+LXLaunchWeir 0.1.1
 Windows x64 | .NET Framework 4.8 or later | Unsigned portable application
 
 1. Extract the ZIP. Double-click LXLaunchWeir.exe as your regular user.

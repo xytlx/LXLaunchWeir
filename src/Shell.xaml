@@ -23,7 +23,7 @@
             <ControlTemplate.Triggers>
               <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="feedback" Property="Background" Value="#17007F90"/></Trigger>
               <Trigger Property="IsPressed" Value="True"><Setter TargetName="feedback" Property="Background" Value="#30042C3A"/></Trigger>
-              <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="line" Property="BorderBrush" Value="#EC9421"/></Trigger>
+              <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="line" Property="BorderBrush" Value="#82A8F3"/></Trigger>
               <Trigger Property="IsEnabled" Value="False"><Setter TargetName="line" Property="Opacity" Value="0.47"/></Trigger>
             </ControlTemplate.Triggers>
           </ControlTemplate>

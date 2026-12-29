@@ -129,7 +129,7 @@ namespace Weir
                     Place(row,undo,Dock.Right);
                 }
                 var state=Frame(Text(L(r.Health),12,r.Health=="ok"?Teal:Rust,true),
-                    r.Health=="ok"?"#DCF3EC":"#FFECD8",7,9,5);
+                    r.Health=="ok"?"#DCF3EC":"#E9EFFD",7,9,5);
                 state.Margin=new Thickness(8,0,6,0); Place(row,state,Dock.Right);
                 var text=new StackPanel();
                 text.Children.Add(Text(r.Name,16,Ink,true));

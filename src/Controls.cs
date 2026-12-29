@@ -54,7 +54,7 @@ namespace Weir
             var b=new Button {Tag=tag, Foreground=Paint(fg),VerticalAlignment=VerticalAlignment.Center};
             if(primary || danger)
             {
-                b.Background=Paint(primary?"#006E68":"#A3371D");
+                b.Background=Paint(primary?"#006E68":"#7A28D9");
                 b.Padding=new Thickness(18,11,18,11);
             }
             if(active) b.Background=Paint("#D8F3EF");
@@ -81,7 +81,7 @@ namespace Weir
             var icon=Glyph(problem?"\uE7BA":"\uE73E",16,problem?Rust:Teal);
             icon.Margin=new Thickness(0,0,10,0);
             Place(bar,icon,Dock.Left); bar.Children.Add(Text(message,14,problem?Rust:Teal,true));
-            var flag=Frame(bar,problem?"#FFF0DE":"#DAF5EA",9,14,11);
+            var flag=Frame(bar,problem?"#EDF2FD":"#DAF5EA",9,14,11);
             flag.Margin=new Thickness(0,0,0,12); flag.HorizontalAlignment=HorizontalAlignment.Stretch;
             AutomationProperties.SetName(flag,message);
             AutomationProperties.SetLiveSetting(flag,AutomationLiveSetting.Polite);
@@ -120,7 +120,7 @@ namespace Weir
             var guard=Glyph("\uEA18",16,Teal); guard.Margin=new Thickness(0,0,9,0);
             Place(foot,guard,Dock.Left);
             Place(foot,Text(L(Managed?"unavailable":"safe"),13,Secondary),Dock.Left);
-            Place(foot,Text("LXLaunchWeir   /   0.1.0",12,Secondary,true),Dock.Right);
+            Place(foot,Text("LXLaunchWeir   /   0.1.1",12,Secondary,true),Dock.Right);
         }
         void Heading(string title,string lead,Button action=null)
         {

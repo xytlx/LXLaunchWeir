@@ -1,5 +1,8 @@
 # LXLaunchWeir
 
+**0.1.1**  Updated window colors. Your files and saved preferences keep their existing format.
+
+
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 Add trusted portable apps to your own Windows Start menu. Preview names and icons together, resolve collisions and review the full paths before anything is written. Check for broken targets later or undo an individual shortcut.
